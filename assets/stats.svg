@@ -4,9 +4,9 @@
 <line x1="430.0" y1="20" x2="430.0" y2="170" stroke="#8B949E" stroke-opacity="0.3"/>
 <text class="t" x="20" y="34">GitHub Stats</text>
 <text class="l" x="20" y="64">Commits</text>
-<text class="v" x="400" y="64" text-anchor="end">475</text>
+<text class="v" x="400" y="64" text-anchor="end">487</text>
 <text class="l" x="20" y="86">Pull Requests</text>
-<text class="v" x="400" y="86" text-anchor="end">9</text>
+<text class="v" x="400" y="86" text-anchor="end">13</text>
 <text class="l" x="20" y="108">Issues</text>
 <text class="v" x="400" y="108" text-anchor="end">4</text>
 <text class="l" x="20" y="130">Stars Earned</text>
@@ -14,20 +14,20 @@
 <text class="l" x="20" y="152">Public Repos</text>
 <text class="v" x="400" y="152" text-anchor="end">27</text>
 <text class="l" x="20" y="174">Followers</text>
-<text class="v" x="400" y="174" text-anchor="end">39</text>
+<text class="v" x="400" y="174" text-anchor="end">40</text>
 <text class="t" x="450" y="34">Most Used Languages</text>
 <clipPath id="c"><rect x="450" y="50" width="370" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
-<rect x="450.00" y="50" width="280.47" height="10" fill="#4F6D8F"/>
-<rect x="729.97" y="50" width="53.15" height="10" fill="#8FA8C8"/>
-<rect x="782.63" y="50" width="12.22" height="10" fill="#6A8CAF"/>
-<rect x="794.35" y="50" width="12.17" height="10" fill="#A8B8C9"/>
-<rect x="806.02" y="50" width="9.15" height="10" fill="#9BB5A6"/>
+<rect x="450.00" y="50" width="280.36" height="10" fill="#4F6D8F"/>
+<rect x="729.86" y="50" width="53.28" height="10" fill="#8FA8C8"/>
+<rect x="782.64" y="50" width="12.22" height="10" fill="#6A8CAF"/>
+<rect x="794.36" y="50" width="12.16" height="10" fill="#A8B8C9"/>
+<rect x="806.02" y="50" width="9.14" height="10" fill="#9BB5A6"/>
 <rect x="814.66" y="50" width="5.84" height="10" fill="#6A8CAF"/>
 </g>
 <circle cx="455.0" cy="95" r="5" fill="#4F6D8F"/>
-<text class="l" x="466.0" y="100">Python <tspan class="v">75.7%</tspan></text>
+<text class="l" x="466.0" y="100">Python <tspan class="v">75.6%</tspan></text>
 <circle cx="640.0" cy="95" r="5" fill="#8FA8C8"/>
-<text class="l" x="651.0" y="100">JavaScript <tspan class="v">14.2%</tspan></text>
+<text class="l" x="651.0" y="100">JavaScript <tspan class="v">14.3%</tspan></text>
 <circle cx="455.0" cy="127" r="5" fill="#6A8CAF"/>
 <text class="l" x="466.0" y="132">TeX <tspan class="v">3.2%</tspan></text>
 <circle cx="640.0" cy="127" r="5" fill="#A8B8C9"/>
